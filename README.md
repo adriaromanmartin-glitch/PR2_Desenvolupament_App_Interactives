@@ -57,11 +57,3 @@ focus-garden-PR2/
 
 ## Llicència
 Aquest projecte està lliurat amb llicència MIT.
-
-## Fonts i referències
-- Capacitor: https://capacitorjs.com/
-- p5.js: https://p5js.org/
-- ViteJS: https://vitejs.dev/
-- API Quotable: https://api.quotable.io/random
-- Tutorial PR1 de l’assignatura
-- Suport ChatGPT (OpenAI) per codi i integració API
